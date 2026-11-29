@@ -2,14 +2,14 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/nlp-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/nlp-engineer-solutions)
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
-**Overall: 81%**
+**Overall: 100%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 13/13 modules complete |
-| Solutions | `██████░░░░` 62% | 35/56 exercises solved |
+| Solutions | `██████████` 100% | 56/56 exercises solved |
 
 ## Modules
 
@@ -24,10 +24,10 @@ _Generated 2026-11-22 by `aicg org completeness`._
 | `mod-107-machine-translation-and-multilingual-nlp` | ✅ Complete | 31,507 | 12 | 5 | — | 5/5 |
 | `mod-108-embeddings-and-representation-learning` | ✅ Complete | 31,252 | 12 | 4 | — | 4/4 |
 | `mod-109-speech-text-interface` | ✅ Complete | 24,313 | 9 | 3 | — | 3/3 |
-| `mod-110-nlp-data-engineering` | ✅ Complete | 6,794 | 2 | 5 | — | 0/5 |
-| `mod-111-nlp-evaluation` | ✅ Complete | 26,755 | 9 | 4 | — | 0/4 |
-| `mod-112-production-nlp-pipelines` | ✅ Complete | 22,540 | 7 | 4 | — | 0/4 |
-| `mod-113-nlp-systems-design-and-responsible-release` | ✅ Complete | 24,078 | 5 | 4 | — | 0/4 |
+| `mod-110-nlp-data-engineering` | ✅ Complete | 6,794 | 2 | 5 | — | 5/5 |
+| `mod-111-nlp-evaluation` | ✅ Complete | 26,755 | 9 | 4 | — | 4/4 |
+| `mod-112-production-nlp-pipelines` | ✅ Complete | 22,540 | 7 | 4 | — | 4/4 |
+| `mod-113-nlp-systems-design-and-responsible-release` | ✅ Complete | 24,078 | 5 | 4 | — | 4/4 |
 
 ## How this is calculated
 
