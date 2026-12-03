@@ -161,7 +161,7 @@ practitioner implementation example.
   language of filings evolves).
 - **Governance regime.** US: *SR 11-7 Supervisory Guidance on Model Risk Management* —
   Federal Reserve Board. See
-  <https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm>. It mandates
+  <http://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm>. It mandates
   independent validation, documentation, ongoing monitoring, and governance; it is
   older than modern NLP but applies unchanged. SEC and FINRA rules govern market-
   conduct monitoring. EU: MiFID II / GDPR. Additionally, the EU AI Act classifies
@@ -395,7 +395,7 @@ Domain-specific regulatory references cited in the survey:
   the UK MHRA). <https://www.fda.gov/medical-devices/software-medical-device-samd>
   and <https://www.fda.gov/medical-devices/software-medical-device-samd/good-machine-learning-practice-medical-device-development-guiding-principles>.
 - US Federal Reserve. *Supervisory Guidance on Model Risk Management* (SR 11-7).
-  <https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm>.
+  <http://web.archive.org/web/20260414150921/https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm>.
 - EU AI Act — <https://eur-lex.europa.eu/eli/reg/2024/1689/oj> — risk-classification
   framework; several financial and healthcare uses are "high-risk".
 - EU General Data Protection Regulation (GDPR) — <https://eur-lex.europa.eu/eli/reg/2016/679/oj>
